@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+}
+header {
+    background-image: url(Assets/image-header.png);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+nav {
+    padding: 40px 80px;
+
+    li {
+        display: inline-block;
+        color: white;
+    }
+}
+
+ul {
+    float: right;
+    word-spacing: 7px;
+    font-family: "Poppins", sans-serif;
+
+}
+
+h1 {
+    color: white;
+    font-style: medium;
+    font-size: 120px;
+    font-weight: 700;
+    font-family: "DM Sans", sans-serif;
+
+    strong {
+        font-size: 50px;
+    }
+}
+    h2 {
+        color: white;
+        font-style: bold;
+        font-size: 28px;
+        font-family: "DM Sans", sans-serif;
+
+    }
+
+
+
+.divh1 {
+    width: 30%;
+    margin: auto;
+    margin-top: 10px;
+}
+main
+{
+    background-color: black;
+}
