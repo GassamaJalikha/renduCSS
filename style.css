@@ -1,9 +1,13 @@
-*{
+* {
     margin: 0;
 }
+body{background-color: black;
+    color: white;
+}
+
 header {
     background-image: url(Assets/image-header.png);
-    height: 100vh;
+    height: 150vh;
     background-repeat: no-repeat;
     background-size: cover;
 }
@@ -19,7 +23,6 @@ nav {
 
 ul {
     float: right;
-    word-spacing: 7px;
     font-family: "Poppins", sans-serif;
 
 }
@@ -35,22 +38,70 @@ h1 {
         font-size: 50px;
     }
 }
-    h2 {
-        color: white;
-        font-style: bold;
-        font-size: 28px;
-        font-family: "DM Sans", sans-serif;
 
-    }
-
-
+h2 {
+    color: white;
+    font-style: bold;
+    font-size: 28px;
+    font-family: "DM Sans", sans-serif;
+    margin: auto;
+    margin: 5px; 
+}
 
 .divh1 {
-    width: 30%;
     margin: auto;
     margin-top: 10px;
+    text-align: center;
 }
-main
-{
+
+main {
     background-color: black;
+    li{
+        text-align: center;
+      display: inline-block;
+    }
 }
+
+.btn {
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 15px 32px;
+    border-radius: 8px;
+    text-transform: capitalize;
+}
+
+.secondary {
+    background-color: white;
+    color: black;
+}
+
+.divbtn {
+    margin: auto;
+    padding: 80px 10px;
+    text-align: left;
+    padding-bottom: 200px;
+    text-align: center;
+}
+    
+.secth2 {
+    margin: auto;
+    width: 500px;
+    color: white;
+
+    ul {
+        font-size: 28px;
+        font-style: bold;
+    
+    }
+}
+
+.sectionPadding
+{ padding-block: 120px;
+    padding-inline: 24px;
+}
+.container{
+    width: 800px;
+    margin: auto;
+}
+
